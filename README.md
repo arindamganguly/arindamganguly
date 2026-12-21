@@ -1,13 +1,11 @@
 <div align="center">
 
 <img src="assets/profile-banner.svg" alt="Arindam Ganguly | Software Engineer" width="100%">
-
 <a href="https://www.linkedin.com/in/arindam-ganguly/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://leetcode.com/u/arindam_ganguly/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
 <a href="https://github.com/arindamganguly"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=55D6FF&center=true&vCenter=true&width=750&lines=Information+Technology+Undergraduate;Software+Engineering+%7C+DSA+%7C+Full+Stack;Building+useful+things%2C+one+commit+at+a+time" alt="Typing introduction">
-
 </div>
 
 ## `Who am I ?`
