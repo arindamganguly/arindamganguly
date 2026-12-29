@@ -121,9 +121,7 @@ I'm **Arindam Ganguly**, an Information Technology undergraduate at **Jalpaiguri
 [![GitHub](https://img.shields.io/badge/GitHub-arindamganguly-181717?style=for-the-badge&logo=github)](https://github.com/arindamganguly)
 
 </div>
-
 ---
-
 <div align="center">
 <sub>Learn deeply. Build consistently. Improve continuously.</sub>
 </div>
